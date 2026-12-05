@@ -1,4 +1,4 @@
-# notability_clone
+# notability
 
 A new Flutter project.
 
